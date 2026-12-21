@@ -185,3 +185,13 @@ npm run dev
 5. **Frontend** ส่งข้อมูลการจอง (พร้อม Token) ไปที่ **Backend**
 6. **Backend** ตรวจสอบว่าคอร์ดว่างหรือไม่ หากว่างจะบันทึกข้อมูลลง **Database** และส่งสถานะ "สำเร็จ" กลับไป
 7. **Frontend** อัปเดตหน้าจอแสดงผลว่า "จองคอร์ดสำเร็จแล้ว"
+
+## Contributors
+
+<table>
+  <tr>
+    <td align="center" width="145"><a href="https://github.com/Kanaphat4539"><img src="https://github.com/Kanaphat4539.png?size=128" width="64" height="64" alt="" /><br />@Kanaphat4539</a></td>
+    <td align="center" width="145"><a href="https://github.com/MIDTION"><img src="https://github.com/MIDTION.png?size=128" width="64" height="64" alt="" /><br />@MIDTION</a></td>
+    <td align="center" width="145"><a href="https://github.com/Newtee0bit"><img src="https://github.com/Newtee0bit.png?size=128" width="64" height="64" alt="" /><br />@Newtee0bit</a></td>
+  </tr>
+</table>
